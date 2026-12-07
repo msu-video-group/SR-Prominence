@@ -1,0 +1,1218 @@
+[
+  {
+    "id": "0ff2a9e5ed288222@SR@StableSR-turbo-4@MT@ssim@MS@dist.png",
+    "subset": "open_images",
+    "prominence": 0.1,
+    "method": "StableSR-turbo",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/9ae5264d5efe66c3c2d3-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/9ae5264d5efe66c3c2d3-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/9ae5264d5efe66c3c2d3-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/9ae5264d5efe66c3c2d3-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/9ae5264d5efe66c3c2d3-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/9ae5264d5efe66c3c2d3-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/9ae5264d5efe66c3c2d3-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/9ae5264d5efe66c3c2d3-mask-thumb.webp"
+  },
+  {
+    "id": "0b30ad1afeba9bca@SR@SinSR-default@MT@desra-bin@MS@dist.png",
+    "subset": "open_images",
+    "prominence": 0.1333333333333333,
+    "method": "SinSR",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/75764c416761d3b901dd-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/75764c416761d3b901dd-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/75764c416761d3b901dd-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/75764c416761d3b901dd-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/75764c416761d3b901dd-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/75764c416761d3b901dd-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/75764c416761d3b901dd-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/75764c416761d3b901dd-mask-thumb.webp"
+  },
+  {
+    "id": "0bdcd1cc8c08d4e0@SR@ResShift-default@MT@desra-bin@MS@dist.png",
+    "subset": "open_images",
+    "prominence": 0.1333333333333333,
+    "method": "ResShift",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/7cef00c77ace6785c828-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/7cef00c77ace6785c828-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/7cef00c77ace6785c828-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/7cef00c77ace6785c828-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/7cef00c77ace6785c828-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/7cef00c77ace6785c828-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/7cef00c77ace6785c828-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/7cef00c77ace6785c828-mask-thumb.webp"
+  },
+  {
+    "id": "0eb14d233faf68d2@SR@RealESRGAN@MS@dist.png",
+    "subset": "open_images",
+    "prominence": 0.1333333333333333,
+    "method": "RealESRGAN",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/f6d9c589293e599f1d09-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/f6d9c589293e599f1d09-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/f6d9c589293e599f1d09-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/f6d9c589293e599f1d09-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/f6d9c589293e599f1d09-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/f6d9c589293e599f1d09-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/f6d9c589293e599f1d09-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/f6d9c589293e599f1d09-mask-thumb.webp"
+  },
+  {
+    "id": "3c8454d0ff068b71@SR@PASD-SDXL_x4@MT@LDL@MS@dist.png",
+    "subset": "open_images",
+    "prominence": 0.3666666666666666,
+    "method": "PASD-SDXL",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/e03afdbb07ea297e498d-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/e03afdbb07ea297e498d-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/e03afdbb07ea297e498d-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/e03afdbb07ea297e498d-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/e03afdbb07ea297e498d-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/e03afdbb07ea297e498d-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/e03afdbb07ea297e498d-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/e03afdbb07ea297e498d-mask-thumb.webp"
+  },
+  {
+    "id": "576385118ba212f2@SR@SwinIR@MS@dist.png",
+    "subset": "open_images",
+    "prominence": 0.3793103448275862,
+    "method": "SwinIR",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/3ca6ae0c7e3f111a97c5-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/3ca6ae0c7e3f111a97c5-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/3ca6ae0c7e3f111a97c5-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/3ca6ae0c7e3f111a97c5-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/3ca6ae0c7e3f111a97c5-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/3ca6ae0c7e3f111a97c5-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/3ca6ae0c7e3f111a97c5-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/3ca6ae0c7e3f111a97c5-mask-thumb.webp"
+  },
+  {
+    "id": "4caa7f161916628e@SR@RealESRGAN@MS@dist.png",
+    "subset": "open_images",
+    "prominence": 0.3676470588235294,
+    "method": "RealESRGAN",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/edcf21b9a334daba461b-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/edcf21b9a334daba461b-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/edcf21b9a334daba461b-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/edcf21b9a334daba461b-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/edcf21b9a334daba461b-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/edcf21b9a334daba461b-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/edcf21b9a334daba461b-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/edcf21b9a334daba461b-mask-thumb.webp"
+  },
+  {
+    "id": "0ff2a9e5ed288222@SR@ResShift-default@MT@desra-bin@MS@dist.png",
+    "subset": "open_images",
+    "prominence": 0.3666666666666666,
+    "method": "ResShift",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/011d13e101a0b3c837b6-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/011d13e101a0b3c837b6-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/011d13e101a0b3c837b6-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/011d13e101a0b3c837b6-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/011d13e101a0b3c837b6-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/011d13e101a0b3c837b6-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/011d13e101a0b3c837b6-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/011d13e101a0b3c837b6-mask-thumb.webp"
+  },
+  {
+    "id": "67ddf6580210cd41@SR@SinSR-default@MT@nn-20250421-gtgt-e30-t0.30@MS@dist.png",
+    "subset": "open_images",
+    "prominence": 0.6666666666666666,
+    "method": "SinSR",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/34fb8ef98b4889b6de3e-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/34fb8ef98b4889b6de3e-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/34fb8ef98b4889b6de3e-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/34fb8ef98b4889b6de3e-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/34fb8ef98b4889b6de3e-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/34fb8ef98b4889b6de3e-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/34fb8ef98b4889b6de3e-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/34fb8ef98b4889b6de3e-mask-thumb.webp"
+  },
+  {
+    "id": "519437501a000699@SR@SUPIR_x4@MT@nn-20250421-gtgt-e30-t0.30@MS@dist.png",
+    "subset": "open_images",
+    "prominence": 0.6333333333333333,
+    "method": "SUPIR",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/90a098712aacd31c38cb-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/90a098712aacd31c38cb-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/90a098712aacd31c38cb-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/90a098712aacd31c38cb-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/90a098712aacd31c38cb-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/90a098712aacd31c38cb-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/90a098712aacd31c38cb-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/90a098712aacd31c38cb-mask-thumb.webp"
+  },
+  {
+    "id": "5f04277f94351aa0@SR@SeeSR-turbo-50@MT@bd_jup@MS@dist.png",
+    "subset": "open_images",
+    "prominence": 0.6333333333333333,
+    "method": "SeeSR-turbo",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/b88400cc465003b1ae37-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/b88400cc465003b1ae37-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/b88400cc465003b1ae37-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/b88400cc465003b1ae37-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/b88400cc465003b1ae37-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/b88400cc465003b1ae37-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/b88400cc465003b1ae37-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/b88400cc465003b1ae37-mask-thumb.webp"
+  },
+  {
+    "id": "0ed7018aa2e07c2c@SR@StableSR_x4@MT@bd_jup@MS@dist.png",
+    "subset": "open_images",
+    "prominence": 0.6333333333333333,
+    "method": "StableSR",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/ce793f944b9610886805-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/ce793f944b9610886805-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/ce793f944b9610886805-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/ce793f944b9610886805-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/ce793f944b9610886805-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/ce793f944b9610886805-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/ce793f944b9610886805-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/ce793f944b9610886805-mask-thumb.webp"
+  },
+  {
+    "id": "67f42e10f8a7da0d@SR@SUPIR_x4@MT@LDL@MS@dist.png",
+    "subset": "open_images",
+    "prominence": 0.8333333333333334,
+    "method": "SUPIR",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/b46e0ed5c4f7524b9754-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/b46e0ed5c4f7524b9754-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/b46e0ed5c4f7524b9754-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/b46e0ed5c4f7524b9754-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/b46e0ed5c4f7524b9754-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/b46e0ed5c4f7524b9754-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/b46e0ed5c4f7524b9754-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/b46e0ed5c4f7524b9754-mask-thumb.webp"
+  },
+  {
+    "id": "3c8454d0ff068b71@SR@SeeSR-turbo-50@MT@ssim@MS@dist.png",
+    "subset": "open_images",
+    "prominence": 0.8666666666666667,
+    "method": "SeeSR-turbo",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/abea6b784d556340ca3d-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/abea6b784d556340ca3d-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/abea6b784d556340ca3d-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/abea6b784d556340ca3d-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/abea6b784d556340ca3d-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/abea6b784d556340ca3d-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/abea6b784d556340ca3d-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/abea6b784d556340ca3d-mask-thumb.webp"
+  },
+  {
+    "id": "4e01f6c0491ebf84@SR@RealESRGAN@MS@dist.png",
+    "subset": "open_images",
+    "prominence": 0.8676470588235294,
+    "method": "RealESRGAN",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/60f082a584dd3a1fa2a7-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/60f082a584dd3a1fa2a7-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/60f082a584dd3a1fa2a7-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/60f082a584dd3a1fa2a7-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/60f082a584dd3a1fa2a7-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/60f082a584dd3a1fa2a7-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/60f082a584dd3a1fa2a7-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/60f082a584dd3a1fa2a7-mask-thumb.webp"
+  },
+  {
+    "id": "79e571ee4a79d2e1@SR@PASD-SDXL_x4@MT@ssim@MS@dist.png",
+    "subset": "open_images",
+    "prominence": 0.8666666666666667,
+    "method": "PASD-SDXL",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0ecfb7c19f1035dbbda4-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0ecfb7c19f1035dbbda4-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0ecfb7c19f1035dbbda4-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0ecfb7c19f1035dbbda4-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0ecfb7c19f1035dbbda4-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0ecfb7c19f1035dbbda4-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0ecfb7c19f1035dbbda4-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0ecfb7c19f1035dbbda4-mask-thumb.webp"
+  },
+  {
+    "id": "00039168@SR@SwinIR@MS@dist.png",
+    "subset": "desra",
+    "prominence": 0.1,
+    "method": "SwinIR",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/f4a6f351bea1a8dd21db-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/f4a6f351bea1a8dd21db-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/f4a6f351bea1a8dd21db-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/f4a6f351bea1a8dd21db-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/f4a6f351bea1a8dd21db-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/f4a6f351bea1a8dd21db-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/f4a6f351bea1a8dd21db-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/f4a6f351bea1a8dd21db-mask-thumb.webp"
+  },
+  {
+    "id": "00022278@SR@RealESRGAN@MS@dist.png",
+    "subset": "desra",
+    "prominence": 0.1333333333333333,
+    "method": "RealESRGAN",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/bb441f6c96864a8f3bb9-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/bb441f6c96864a8f3bb9-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/bb441f6c96864a8f3bb9-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/bb441f6c96864a8f3bb9-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/bb441f6c96864a8f3bb9-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/bb441f6c96864a8f3bb9-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/bb441f6c96864a8f3bb9-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/bb441f6c96864a8f3bb9-mask-thumb.webp"
+  },
+  {
+    "id": "00022488@SR@LDL@MS@dist.png",
+    "subset": "desra",
+    "prominence": 0.1333333333333333,
+    "method": "LDL-SR",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/86b4952357a8438615b0-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/86b4952357a8438615b0-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/86b4952357a8438615b0-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/86b4952357a8438615b0-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/86b4952357a8438615b0-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/86b4952357a8438615b0-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/86b4952357a8438615b0-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/86b4952357a8438615b0-mask-thumb.webp"
+  },
+  {
+    "id": "00031597@SR@RealESRGAN@MS@dist.png",
+    "subset": "desra",
+    "prominence": 0.1333333333333333,
+    "method": "RealESRGAN",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/2d3d8b27d8a2c9a9b874-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/2d3d8b27d8a2c9a9b874-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/2d3d8b27d8a2c9a9b874-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/2d3d8b27d8a2c9a9b874-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/2d3d8b27d8a2c9a9b874-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/2d3d8b27d8a2c9a9b874-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/2d3d8b27d8a2c9a9b874-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/2d3d8b27d8a2c9a9b874-mask-thumb.webp"
+  },
+  {
+    "id": "00031956@SR@RealESRGAN@MS@dist.png",
+    "subset": "desra",
+    "prominence": 0.3666666666666666,
+    "method": "RealESRGAN",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/3fc20b9137fe57fb63e3-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/3fc20b9137fe57fb63e3-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/3fc20b9137fe57fb63e3-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/3fc20b9137fe57fb63e3-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/3fc20b9137fe57fb63e3-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/3fc20b9137fe57fb63e3-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/3fc20b9137fe57fb63e3-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/3fc20b9137fe57fb63e3-mask-thumb.webp"
+  },
+  {
+    "id": "00042206@SR@SwinIR@MS@dist.png",
+    "subset": "desra",
+    "prominence": 0.3666666666666666,
+    "method": "SwinIR",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/f3896e0a8b6579922638-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/f3896e0a8b6579922638-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/f3896e0a8b6579922638-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/f3896e0a8b6579922638-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/f3896e0a8b6579922638-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/f3896e0a8b6579922638-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/f3896e0a8b6579922638-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/f3896e0a8b6579922638-mask-thumb.webp"
+  },
+  {
+    "id": "00003837@SR@LDL@MS@dist.png",
+    "subset": "desra",
+    "prominence": 0.3666666666666666,
+    "method": "LDL-SR",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/31541caa7593000ea822-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/31541caa7593000ea822-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/31541caa7593000ea822-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/31541caa7593000ea822-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/31541caa7593000ea822-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/31541caa7593000ea822-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/31541caa7593000ea822-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/31541caa7593000ea822-mask-thumb.webp"
+  },
+  {
+    "id": "00031191@SR@RealESRGAN@MS@dist.png",
+    "subset": "desra",
+    "prominence": 0.4,
+    "method": "RealESRGAN",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/e53e120ff97bacd3028a-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/e53e120ff97bacd3028a-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/e53e120ff97bacd3028a-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/e53e120ff97bacd3028a-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/e53e120ff97bacd3028a-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/e53e120ff97bacd3028a-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/e53e120ff97bacd3028a-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/e53e120ff97bacd3028a-mask-thumb.webp"
+  },
+  {
+    "id": "00013342@SR@LDL@MS@dist.png",
+    "subset": "desra",
+    "prominence": 0.6666666666666666,
+    "method": "LDL-SR",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/83d16cdb39593084d549-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/83d16cdb39593084d549-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/83d16cdb39593084d549-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/83d16cdb39593084d549-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/83d16cdb39593084d549-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/83d16cdb39593084d549-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/83d16cdb39593084d549-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/83d16cdb39593084d549-mask-thumb.webp"
+  },
+  {
+    "id": "00003953@SR@SwinIR@MS@dist.png",
+    "subset": "desra",
+    "prominence": 0.6,
+    "method": "SwinIR",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0abd923dd0b1f9966235-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0abd923dd0b1f9966235-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0abd923dd0b1f9966235-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0abd923dd0b1f9966235-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0abd923dd0b1f9966235-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0abd923dd0b1f9966235-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0abd923dd0b1f9966235-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0abd923dd0b1f9966235-mask-thumb.webp"
+  },
+  {
+    "id": "00030793@SR@RealESRGAN@MS@dist.png",
+    "subset": "desra",
+    "prominence": 0.6666666666666666,
+    "method": "RealESRGAN",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/542a8cea341a63648708-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/542a8cea341a63648708-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/542a8cea341a63648708-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/542a8cea341a63648708-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/542a8cea341a63648708-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/542a8cea341a63648708-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/542a8cea341a63648708-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/542a8cea341a63648708-mask-thumb.webp"
+  },
+  {
+    "id": "00007745@SR@LDL@MS@dist.png",
+    "subset": "desra",
+    "prominence": 0.6333333333333333,
+    "method": "LDL-SR",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/866377758b02fffb94a7-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/866377758b02fffb94a7-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/866377758b02fffb94a7-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/866377758b02fffb94a7-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/866377758b02fffb94a7-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/866377758b02fffb94a7-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/866377758b02fffb94a7-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/866377758b02fffb94a7-mask-thumb.webp"
+  },
+  {
+    "id": "00012150@SR@LDL@MS@dist.png",
+    "subset": "desra",
+    "prominence": 0.9,
+    "method": "LDL-SR",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/298d1c30379d0b02da64-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/298d1c30379d0b02da64-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/298d1c30379d0b02da64-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/298d1c30379d0b02da64-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/298d1c30379d0b02da64-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/298d1c30379d0b02da64-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/298d1c30379d0b02da64-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/298d1c30379d0b02da64-mask-thumb.webp"
+  },
+  {
+    "id": "00046771@SR@SwinIR@MS@dist.png",
+    "subset": "desra",
+    "prominence": 0.9,
+    "method": "SwinIR",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/1778830a7c89d85be820-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/1778830a7c89d85be820-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/1778830a7c89d85be820-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/1778830a7c89d85be820-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/1778830a7c89d85be820-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/1778830a7c89d85be820-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/1778830a7c89d85be820-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/1778830a7c89d85be820-mask-thumb.webp"
+  },
+  {
+    "id": "00027234@SR@RealESRGAN@MS@dist.png",
+    "subset": "desra",
+    "prominence": 0.8333333333333334,
+    "method": "RealESRGAN",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/d7860ae9daf13491837c-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/d7860ae9daf13491837c-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/d7860ae9daf13491837c-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/d7860ae9daf13491837c-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/d7860ae9daf13491837c-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/d7860ae9daf13491837c-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/d7860ae9daf13491837c-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/d7860ae9daf13491837c-mask-thumb.webp"
+  },
+  {
+    "id": "00046779@SR@LDL@MS@dist.png",
+    "subset": "desra",
+    "prominence": 0.8666666666666667,
+    "method": "LDL-SR",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/63c7609f30594d583ec9-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/63c7609f30594d583ec9-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/63c7609f30594d583ec9-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/63c7609f30594d583ec9-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/63c7609f30594d583ec9-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/63c7609f30594d583ec9-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/63c7609f30594d583ec9-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/63c7609f30594d583ec9-mask-thumb.webp"
+  },
+  {
+    "id": "064@SR@StableSR_x4@MT@nn-20250421-gtgt-e30@MS@dist.png",
+    "subset": "urban100",
+    "prominence": 0.14814814814814814,
+    "method": "StableSR",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/12377bd74582123cbef3-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/12377bd74582123cbef3-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/12377bd74582123cbef3-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/12377bd74582123cbef3-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/12377bd74582123cbef3-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/12377bd74582123cbef3-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/12377bd74582123cbef3-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/12377bd74582123cbef3-mask-thumb.webp"
+  },
+  {
+    "id": "088@SR@SUPIR-v0F-half_x4@MT@ssm_jup@MS@dist.png",
+    "subset": "urban100",
+    "prominence": 0.13793103448275862,
+    "method": "SUPIR-half",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/ddcc22cc46a7360be046-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/ddcc22cc46a7360be046-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/ddcc22cc46a7360be046-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/ddcc22cc46a7360be046-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/ddcc22cc46a7360be046-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/ddcc22cc46a7360be046-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/ddcc22cc46a7360be046-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/ddcc22cc46a7360be046-mask-thumb.webp"
+  },
+  {
+    "id": "004@SR@SeeSR-turbo-50_x4@MT@nn-20250421-gtgt-e30@MS@dist.png",
+    "subset": "urban100",
+    "prominence": 0.14285714285714285,
+    "method": "SeeSR-turbo",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/8e214a5e42d569abe97a-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/8e214a5e42d569abe97a-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/8e214a5e42d569abe97a-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/8e214a5e42d569abe97a-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/8e214a5e42d569abe97a-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/8e214a5e42d569abe97a-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/8e214a5e42d569abe97a-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/8e214a5e42d569abe97a-mask-thumb.webp"
+  },
+  {
+    "id": "067@SR@SUPIR-v0F_x4@MT@nn-20250421-gtgt-e30@MS@dist.png",
+    "subset": "urban100",
+    "prominence": 0.14285714285714285,
+    "method": "SUPIR",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/a81ce4de6a423896d948-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/a81ce4de6a423896d948-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/a81ce4de6a423896d948-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/a81ce4de6a423896d948-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/a81ce4de6a423896d948-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/a81ce4de6a423896d948-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/a81ce4de6a423896d948-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/a81ce4de6a423896d948-mask-thumb.webp"
+  },
+  {
+    "id": "004@SR@GFPGAN_x4@MT@bd_jup@MS@dist.png",
+    "subset": "urban100",
+    "prominence": 0.4074074074074074,
+    "method": "GFPGAN",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/848159ad6ee520e23bba-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/848159ad6ee520e23bba-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/848159ad6ee520e23bba-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/848159ad6ee520e23bba-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/848159ad6ee520e23bba-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/848159ad6ee520e23bba-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/848159ad6ee520e23bba-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/848159ad6ee520e23bba-mask-thumb.webp"
+  },
+  {
+    "id": "019@SR@StableSR-turbo-4_x4@MT@ssm_jup@MS@dist.png",
+    "subset": "urban100",
+    "prominence": 0.3793103448275862,
+    "method": "StableSR-turbo",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/4dfe167802df4c8b1167-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/4dfe167802df4c8b1167-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/4dfe167802df4c8b1167-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/4dfe167802df4c8b1167-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/4dfe167802df4c8b1167-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/4dfe167802df4c8b1167-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/4dfe167802df4c8b1167-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/4dfe167802df4c8b1167-mask-thumb.webp"
+  },
+  {
+    "id": "076@SR@RLFN_x4@MT@nn-20250421-gtgt-e30@MS@dist.png",
+    "subset": "urban100",
+    "prominence": 0.3793103448275862,
+    "method": "RLFN",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/ebc2a3e50926f9749995-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/ebc2a3e50926f9749995-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/ebc2a3e50926f9749995-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/ebc2a3e50926f9749995-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/ebc2a3e50926f9749995-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/ebc2a3e50926f9749995-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/ebc2a3e50926f9749995-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/ebc2a3e50926f9749995-mask-thumb.webp"
+  },
+  {
+    "id": "098@SR@SinSR_x4@MT@ssm_jup@MS@dist.png",
+    "subset": "urban100",
+    "prominence": 0.37037037037037035,
+    "method": "SinSR",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/af77dda8b35686d3fc78-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/af77dda8b35686d3fc78-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/af77dda8b35686d3fc78-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/af77dda8b35686d3fc78-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/af77dda8b35686d3fc78-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/af77dda8b35686d3fc78-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/af77dda8b35686d3fc78-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/af77dda8b35686d3fc78-mask-thumb.webp"
+  },
+  {
+    "id": "061@SR@SUPIR-v0F-half_x4@MT@bd_jup@MS@dist.png",
+    "subset": "urban100",
+    "prominence": 0.5925925925925926,
+    "method": "SUPIR-half",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/7b8b097ae56039651a7b-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/7b8b097ae56039651a7b-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/7b8b097ae56039651a7b-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/7b8b097ae56039651a7b-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/7b8b097ae56039651a7b-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/7b8b097ae56039651a7b-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/7b8b097ae56039651a7b-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/7b8b097ae56039651a7b-mask-thumb.webp"
+  },
+  {
+    "id": "067@SR@GFPGAN_x4@MT@dists@MS@dist.png",
+    "subset": "urban100",
+    "prominence": 0.6333333333333333,
+    "method": "GFPGAN",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/701074fddda9a707de61-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/701074fddda9a707de61-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/701074fddda9a707de61-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/701074fddda9a707de61-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/701074fddda9a707de61-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/701074fddda9a707de61-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/701074fddda9a707de61-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/701074fddda9a707de61-mask-thumb.webp"
+  },
+  {
+    "id": "019@SR@OSEDiff_x4@MT@ssm_jup@MS@dist.png",
+    "subset": "urban100",
+    "prominence": 0.5925925925925926,
+    "method": "OSEDiff",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/b48072572d78b49ab693-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/b48072572d78b49ab693-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/b48072572d78b49ab693-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/b48072572d78b49ab693-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/b48072572d78b49ab693-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/b48072572d78b49ab693-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/b48072572d78b49ab693-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/b48072572d78b49ab693-mask-thumb.webp"
+  },
+  {
+    "id": "098@SR@RealSR-DF2K_x4@MT@ssim@MS@dist.png",
+    "subset": "urban100",
+    "prominence": 0.5666666666666667,
+    "method": "RealSR",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/d80c2e3c2471d2591eea-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/d80c2e3c2471d2591eea-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/d80c2e3c2471d2591eea-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/d80c2e3c2471d2591eea-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/d80c2e3c2471d2591eea-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/d80c2e3c2471d2591eea-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/d80c2e3c2471d2591eea-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/d80c2e3c2471d2591eea-mask-thumb.webp"
+  },
+  {
+    "id": "062@SR@OSEDiff_x4@MT@nn-20250421-gtgt-e30@MS@dist.png",
+    "subset": "urban100",
+    "prominence": 0.8928571428571429,
+    "method": "OSEDiff",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/63c59651cdad1c93c36a-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/63c59651cdad1c93c36a-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/63c59651cdad1c93c36a-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/63c59651cdad1c93c36a-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/63c59651cdad1c93c36a-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/63c59651cdad1c93c36a-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/63c59651cdad1c93c36a-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/63c59651cdad1c93c36a-mask-thumb.webp"
+  },
+  {
+    "id": "092@SR@SwinIR-M_x4_GAN@MT@dists@MS@dist.png",
+    "subset": "urban100",
+    "prominence": 0.8666666666666667,
+    "method": "SwinIR",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/75d5921a958527b8b548-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/75d5921a958527b8b548-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/75d5921a958527b8b548-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/75d5921a958527b8b548-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/75d5921a958527b8b548-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/75d5921a958527b8b548-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/75d5921a958527b8b548-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/75d5921a958527b8b548-mask-thumb.webp"
+  },
+  {
+    "id": "076@SR@SinSR_x4@MT@nn-20250421-gtgt-e30@MS@dist.png",
+    "subset": "urban100",
+    "prominence": 0.8571428571428571,
+    "method": "SinSR",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/d2a45867d1ce5f7f8d75-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/d2a45867d1ce5f7f8d75-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/d2a45867d1ce5f7f8d75-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/d2a45867d1ce5f7f8d75-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/d2a45867d1ce5f7f8d75-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/d2a45867d1ce5f7f8d75-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/d2a45867d1ce5f7f8d75-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/d2a45867d1ce5f7f8d75-mask-thumb.webp"
+  },
+  {
+    "id": "061@SR@StableSR_x4@MT@ssim@MS@dist.png",
+    "subset": "urban100",
+    "prominence": 0.8333333333333334,
+    "method": "StableSR",
+    "reference": "HR reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/2635f63764f95d5bc307-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/2635f63764f95d5bc307-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/2635f63764f95d5bc307-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/2635f63764f95d5bc307-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/2635f63764f95d5bc307-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/2635f63764f95d5bc307-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/2635f63764f95d5bc307-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/2635f63764f95d5bc307-mask-thumb.webp"
+  },
+  {
+    "id": "092@SR@DRCT_x4@MT@ssm_jup@MS@dist.png",
+    "subset": "urban100_hr",
+    "prominence": 0.1333333333333333,
+    "method": "DRCT",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/2d1747612fc2657d1f9b-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/2d1747612fc2657d1f9b-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/2d1747612fc2657d1f9b-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/2d1747612fc2657d1f9b-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/2d1747612fc2657d1f9b-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/2d1747612fc2657d1f9b-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/2d1747612fc2657d1f9b-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/2d1747612fc2657d1f9b-mask-thumb.webp"
+  },
+  {
+    "id": "049@SR@HAT-L@MT@bd_jup@MS@dist.png",
+    "subset": "urban100_hr",
+    "prominence": 0.1333333333333333,
+    "method": "HAT-L",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/95178d1044c9ad670ddf-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/95178d1044c9ad670ddf-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/95178d1044c9ad670ddf-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/95178d1044c9ad670ddf-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/95178d1044c9ad670ddf-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/95178d1044c9ad670ddf-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/95178d1044c9ad670ddf-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/95178d1044c9ad670ddf-mask-thumb.webp"
+  },
+  {
+    "id": "098@SR@ResShift_x4@MT@ssm_jup@MS@dist.png",
+    "subset": "urban100_hr",
+    "prominence": 0.1333333333333333,
+    "method": "ResShift",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0c906f509284974b8cec-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0c906f509284974b8cec-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0c906f509284974b8cec-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0c906f509284974b8cec-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0c906f509284974b8cec-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0c906f509284974b8cec-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0c906f509284974b8cec-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0c906f509284974b8cec-mask-thumb.webp"
+  },
+  {
+    "id": "058@SR@PASD-SDXL_x4@MT@dists@MS@dist.png",
+    "subset": "urban100_hr",
+    "prominence": 0.1666666666666666,
+    "method": "PASD-SDXL",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/4041b6abc2dbbe49206a-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/4041b6abc2dbbe49206a-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/4041b6abc2dbbe49206a-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/4041b6abc2dbbe49206a-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/4041b6abc2dbbe49206a-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/4041b6abc2dbbe49206a-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/4041b6abc2dbbe49206a-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/4041b6abc2dbbe49206a-mask-thumb.webp"
+  },
+  {
+    "id": "090@SR@RealSR-DF2K_x4@MT@dists@MS@dist.png",
+    "subset": "urban100_hr",
+    "prominence": 0.4,
+    "method": "RealSR",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/9d89cae6f9f1f3a99458-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/9d89cae6f9f1f3a99458-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/9d89cae6f9f1f3a99458-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/9d89cae6f9f1f3a99458-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/9d89cae6f9f1f3a99458-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/9d89cae6f9f1f3a99458-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/9d89cae6f9f1f3a99458-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/9d89cae6f9f1f3a99458-mask-thumb.webp"
+  },
+  {
+    "id": "085@SR@OSEDiff_x4@MT@nn-20250421-gtgt-e30@MS@dist.png",
+    "subset": "urban100_hr",
+    "prominence": 0.3666666666666666,
+    "method": "OSEDiff",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0c70fb8b2ca31b6e81c3-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0c70fb8b2ca31b6e81c3-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0c70fb8b2ca31b6e81c3-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0c70fb8b2ca31b6e81c3-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0c70fb8b2ca31b6e81c3-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0c70fb8b2ca31b6e81c3-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0c70fb8b2ca31b6e81c3-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/0c70fb8b2ca31b6e81c3-mask-thumb.webp"
+  },
+  {
+    "id": "092@SR@SPAN_x4@MT@dists@MS@dist.png",
+    "subset": "urban100_hr",
+    "prominence": 0.3666666666666666,
+    "method": "SPAN",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/06f8942ee59264bd1a56-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/06f8942ee59264bd1a56-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/06f8942ee59264bd1a56-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/06f8942ee59264bd1a56-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/06f8942ee59264bd1a56-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/06f8942ee59264bd1a56-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/06f8942ee59264bd1a56-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/06f8942ee59264bd1a56-mask-thumb.webp"
+  },
+  {
+    "id": "062@SR@HAT-L@MT@dists@MS@dist.png",
+    "subset": "urban100_hr",
+    "prominence": 0.4,
+    "method": "HAT-L",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/e6c27d8629031bd986db-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/e6c27d8629031bd986db-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/e6c27d8629031bd986db-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/e6c27d8629031bd986db-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/e6c27d8629031bd986db-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/e6c27d8629031bd986db-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/e6c27d8629031bd986db-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/e6c27d8629031bd986db-mask-thumb.webp"
+  },
+  {
+    "id": "061@SR@StableSR_x4@MT@ssim@MS@dist.png",
+    "subset": "urban100_hr",
+    "prominence": 0.6333333333333333,
+    "method": "StableSR",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/fd3b47f881823456dce6-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/fd3b47f881823456dce6-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/fd3b47f881823456dce6-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/fd3b47f881823456dce6-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/fd3b47f881823456dce6-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/fd3b47f881823456dce6-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/fd3b47f881823456dce6-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/fd3b47f881823456dce6-mask-thumb.webp"
+  },
+  {
+    "id": "032@SR@SeeSR_x4@MT@dists@MS@dist.png",
+    "subset": "urban100_hr",
+    "prominence": 0.6333333333333333,
+    "method": "SeeSR",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/5fe6889756508e960895-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/5fe6889756508e960895-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/5fe6889756508e960895-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/5fe6889756508e960895-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/5fe6889756508e960895-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/5fe6889756508e960895-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/5fe6889756508e960895-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/5fe6889756508e960895-mask-thumb.webp"
+  },
+  {
+    "id": "034@SR@RealESRGAN_x4plus@MT@ssim@MS@dist.png",
+    "subset": "urban100_hr",
+    "prominence": 0.6,
+    "method": "RealESRGAN",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/5afbdec39e9d81b12a27-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/5afbdec39e9d81b12a27-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/5afbdec39e9d81b12a27-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/5afbdec39e9d81b12a27-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/5afbdec39e9d81b12a27-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/5afbdec39e9d81b12a27-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/5afbdec39e9d81b12a27-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/5afbdec39e9d81b12a27-mask-thumb.webp"
+  },
+  {
+    "id": "044@SR@SeeSR-turbo-50_x4@MT@ssim@MS@dist.png",
+    "subset": "urban100_hr",
+    "prominence": 0.6,
+    "method": "SeeSR-turbo",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/3960ce554e8b3a48b44b-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/3960ce554e8b3a48b44b-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/3960ce554e8b3a48b44b-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/3960ce554e8b3a48b44b-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/3960ce554e8b3a48b44b-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/3960ce554e8b3a48b44b-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/3960ce554e8b3a48b44b-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/3960ce554e8b3a48b44b-mask-thumb.webp"
+  },
+  {
+    "id": "098@SR@SwinIR-M_x4_GAN@MT@LDL@MS@dist.png",
+    "subset": "urban100_hr",
+    "prominence": 0.8333333333333334,
+    "method": "SwinIR",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/77ee69c294c3b1cce979-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/77ee69c294c3b1cce979-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/77ee69c294c3b1cce979-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/77ee69c294c3b1cce979-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/77ee69c294c3b1cce979-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/77ee69c294c3b1cce979-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/77ee69c294c3b1cce979-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/77ee69c294c3b1cce979-mask-thumb.webp"
+  },
+  {
+    "id": "060@SR@SinSR_x4@MT@ssim@MS@dist.png",
+    "subset": "urban100_hr",
+    "prominence": 0.8666666666666667,
+    "method": "SinSR",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/8b46f00c4cdcc922c302-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/8b46f00c4cdcc922c302-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/8b46f00c4cdcc922c302-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/8b46f00c4cdcc922c302-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/8b46f00c4cdcc922c302-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/8b46f00c4cdcc922c302-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/8b46f00c4cdcc922c302-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/8b46f00c4cdcc922c302-mask-thumb.webp"
+  },
+  {
+    "id": "034@SR@LDL_x4@MT@ssim@MS@dist.png",
+    "subset": "urban100_hr",
+    "prominence": 0.8333333333333334,
+    "method": "LDL-SR",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/7ddb137a4112c25a64f7-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/7ddb137a4112c25a64f7-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/7ddb137a4112c25a64f7-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/7ddb137a4112c25a64f7-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/7ddb137a4112c25a64f7-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/7ddb137a4112c25a64f7-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/7ddb137a4112c25a64f7-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/7ddb137a4112c25a64f7-mask-thumb.webp"
+  },
+  {
+    "id": "061@SR@SeeSR-turbo-50_x4@MT@nn-20250421-gtgt-e30@MS@dist.png",
+    "subset": "urban100_hr",
+    "prominence": 0.9666666666666668,
+    "method": "SeeSR-turbo",
+    "reference": "RLFN pseudo-reference",
+    "overlays": {
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/9dde1ad4349d3cad1cba-desra-thumb.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/9dde1ad4349d3cad1cba-dists-thumb.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/9dde1ad4349d3cad1cba-baseline-thumb.webp"
+    },
+    "full": {
+      "mask": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/9dde1ad4349d3cad1cba-mask-full.webp",
+      "desra": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/9dde1ad4349d3cad1cba-desra-full.webp",
+      "dists": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/9dde1ad4349d3cad1cba-dists-full.webp",
+      "baseline": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/9dde1ad4349d3cad1cba-baseline-full.webp"
+    },
+    "image": "https://storage.videoprocessing.ai/sr-prominence/assets/gallery-generated/v1/9dde1ad4349d3cad1cba-mask-thumb.webp"
+  }
+]
