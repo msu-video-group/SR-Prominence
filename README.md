@@ -5,6 +5,7 @@
 <p align="center">
 <a href="https://arxiv.org/abs/2605.14847"><img src="https://img.shields.io/badge/arXiv-2605.14847-b31b1b.svg" alt="arXiv"></a>
 <a href="https://huggingface.co/datasets/imolodetskikh/sr-artifact-prominence"><img src="https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg" alt="Hugging Face dataset"></a>
+<a href="https://msu-video-group.github.io/SR-Prominence/"><img src="https://img.shields.io/badge/Project%20page-Interactive%20gallery-blue" alt="Project page and interactive gallery"></a>
 </p>
 
 Modern image super-resolution methods often generate visual artifacts: unnatural textures, smeared faces or garbled text.
